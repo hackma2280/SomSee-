@@ -1,0 +1,7 @@
+ScriptHub.lua                 -- Single self-contained executable Luau file
+├── [1] CONFIG                -- User-editable hub metadata, tabs, scripts & per-script settings
+├── [2] ENV & PERSISTENCE     -- Executor detection, safe GUI parenting, file persistence & cleanup
+├── [3] THEME & TOKENS        -- Dark/Light color palettes, typography, radii, spacing & motion tokens
+├── [4] UI PRIMITIVES         -- Vector icons, clamped drag handlers, buttons, toggles, sliders & cards
+├── [5] HUB SHELL & VIEWS     -- FAB (tap/double-tap/long-press), responsive tabs, search, sub-panel & toasts
+└── [6] EXECUTION ENGINE      -- Sandboxed xpcall runner, state machine (Idle/Loading/Running/Error) & auto-run
