@@ -1,5 +1,5 @@
 -- One-line loadstring usage:
--- loadstring(game:HttpGet("https://raw.githubusercontent.com/your-user/your-repo/main/ScriptHub.lua"))()
+-- loadstring(game:HttpGet("https://raw.githubusercontent.com/hackma2280/SomSee-/refs/heads/main/ScriptHub.lua"))()
 
 -- ============================================================================
 -- [1] CONFIG (Edit this table to customize your hub — no UI edits required)
