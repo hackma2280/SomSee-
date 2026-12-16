@@ -10,7 +10,7 @@
 อัปโหลดไฟล์ `ScriptHub.luau` ขึ้น GitHub (แบบ Raw) หรือโฮสต์ไฟล์ข้อความ แล้วใช้คำสั่งบรรทัดเดียวนี้ใน Executor:
 
 ```lua
-loadstring(game:HttpGet("https://raw.githubusercontent.com/your-user/your-repo/main/ScriptHub.luau"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/hackma2280/SomSee-/refs/heads/main/ScriptHub.lua"))()
 ```
 
 ### วิธีที่ 2: รันจากไฟล์ในเครื่อง (Local Workspace)
